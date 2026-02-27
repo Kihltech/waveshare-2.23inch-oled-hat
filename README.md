@@ -89,10 +89,11 @@ The SSD1305 is similar to the SSD1306 but has important differences:
 
 ```
 ├── README.md
-├── ssd1305.py               # Standalone SSD1305 SPI driver module
+├── ssd1305.py                # Standalone SSD1305 SPI driver module
 ├── test_01_spi_check.py      # SPI bus verification
 ├── test_02_raw_ssd1305.py    # Raw initialization and pixel test
 ├── test_03_driver_demo.py    # Full demo with text and graphics
+├── test_04_offset_diagnostic.py  # Column offset diagnostic tool
 └── .gitignore
 ```
 
